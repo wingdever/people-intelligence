@@ -345,7 +345,8 @@ authors/                  按人分组，每人一个目录
 │   └── personal-ledger.md  个人账本（动机、期权、止损）
 └── redmaplewww/          redmaplewww
     └── redmaplewww.md    项目清单 + 逐门核查
-projects/                 项目本身（待填）
+projects/                 项目本身
+├── cooperation-agent.md  合作代理（草案）
 misc/                     不属于以上任何一层的方法与工具
 ├── thinking-workflow.md  思路整理
 └── concept-precision.md  从模糊认识到可替换模块
