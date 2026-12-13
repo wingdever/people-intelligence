@@ -370,6 +370,7 @@ N 对 C 的关系不是线性的：
 | 某位参与者怎么看、怎么做、打算做什么 | `authors/<作者>/` |
 | 被推翻的判断 | `flag/decisions.md` |
 | 还没答的问题 | `flag/open-questions.md` |
+| 怎么验证一个假设（观察口径） | 相关项目目录下，如 `projects/coop-agent/observation.md` |
 
 ---
 
@@ -384,8 +385,8 @@ flag/                     旗帜与围绕旗帜的公共文本
 ├── FLAG.md               第一层：旗帜（无人有排他权，各自一版）
 ├── INITIATIVE.md         承诺：四条 + 记录与背书
 ├── WORKS.md              第三层：已做／在做／将做
-├── decisions.md          被推翻的判断 D1–D12
-└── open-questions.md     未决问题 Q1–Q8
+├── decisions.md          被推翻的判断 D1–D36
+└── open-questions.md     未决问题 Q1–Q8／R1–R4／P1–P5
 authors/                  按人分组，每人一个目录
 ├── authors.md            三道门 + 名单索引
 ├── wingdever/            wingdever（魏宁）
@@ -395,9 +396,11 @@ authors/                  按人分组，每人一个目录
 └── redmaplewww/          redmaplewww
     └── redmaplewww.md    项目清单 + 逐门核查
 projects/                 项目本身，一个项目一个目录
+├── projects.md           项目索引与命名约定
 └── coop-agent/           合作代理
     ├── README.md         草案：契约、场景、网络、成本
-    └── discussions.md    讨论记录（追加式，不改历史）
+    ├── discussions.md    讨论记录（追加式，不改历史）
+    └── observation.md    观察口径：频率假设怎么被验证
 misc/                     不属于以上任何一层的方法与工具
 ├── thinking-workflow.md  思路整理
 └── concept-precision.md  从模糊认识到可替换模块
