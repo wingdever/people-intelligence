@@ -19,6 +19,6 @@ project-name(author-name(platform-name))
 
 | 项目 | 标识 | 作者 | 一句话 | 状态 |
 |---|---|---|---|---|
-| [`coop-agent`](coop-agent/README.md) | `coop-agent(wingdever(github))` | wingdever | 代表一个主体与他人合作；核心是通信契约 | 草案 |
+| [`coop-agent`](coop-agent/README.md) | `coop-agent(wingdever(github))`（实现时另建仓库） | wingdever | 代表一个主体与他人合作；核心是通信契约 | 草案（不在此仓库实现） |
 
 > 本仓库自身：主地址在 <https://github.com/wingdever/people-intelligence>；日常推送与交互走 Gitee（<https://gitee.com/wingdever/people-intelligence>），再由 Gitee 同步到 GitHub。
