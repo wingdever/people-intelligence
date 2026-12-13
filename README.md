@@ -1,5 +1,9 @@
 # 平民智能 · 纲领 v0.1
 
+> **主地址**：<https://github.com/wingdever/people-intelligence>（原件所在地）　｜　**交互与镜像**：<https://gitee.com/wingdever/people-intelligence>
+>
+> 日常改动推到 Gitee，再由 Gitee 的镜像任务同步到 GitHub。原因只是网络可达性，不是地位差别：**地址在 GitHub，动手在 Gitee。**
+
 > 状态：草案，可以被改。
 > 建立：2026-12-13 ｜ 最后修改：2026-12-13
 > 本文件是讨论的沉淀，不是定论。凡标「待确认」的，是尚未定下的推论。
