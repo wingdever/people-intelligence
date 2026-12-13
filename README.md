@@ -353,7 +353,7 @@ authors/                  按人分组，每人一个目录
 ├── authors.md            三道门 + 名单索引
 ├── wingdever/            wingdever（魏宁）
 │   ├── wingdever.md      项目清单 + 仓库画像
-│   ├── views.md          观点与偏好（他对平民智能、合作代理的看法）
+│   ├── opinions.md          观点与偏好（他对平民智能、合作代理的看法）
 │   └── personal-ledger.md  个人账本（动机、期权、止损）
 └── redmaplewww/          redmaplewww
     └── redmaplewww.md    项目清单 + 逐门核查
