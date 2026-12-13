@@ -1,7 +1,21 @@
-每个项目目录的名称为 project-name(author-name(platform-name))
+# 项目索引
+
+## 命名
+
+```
+project-name(author-name(platform-name))
+```
+
+- **`platform-name`**：代码托管平台，例如 `github`／`gitee`／`gitlab`。它的作用只有一个——**消除重名**。同一个作者名在不同平台上可能是不同的人，同一个项目名在不同作者名下也可能是不同的东西；带上平台，标识才唯一。
+- **`author-name`**：发布者的账号名，不是真名。
+- **`project-name`**：项目名本身，小写加连字符。
+
+**这是标识，不是授权。** 写全是为了让人能找到原件、知道该找谁问；它不表示谁拥有什么，也不禁止任何人 fork 或用同样的名字另作一版（见 `../README.md` 0.1、`../flag/open-questions.md` R2）。
+
+**目录名用短名，全标识写在表里。** 目录名带括号不方便路径和命令行，所以目录保持 `项目名/`；唯一标识记在下表的「标识」列。需要严格引用时用标识。
 
 ## 目录
 
-| 项目 | 作者 | 一句话 | 状态 |
-|---|---|---|---|
-| [`coop-agent`](coop-agent/README.md) | wingdever | 代表一个主体与他人合作；核心是通信契约 | 草案 |
+| 项目 | 标识 | 作者 | 一句话 | 状态 |
+|---|---|---|---|---|
+| [`coop-agent`](coop-agent/README.md) | `coop-agent(wingdever(gitee))` | wingdever | 代表一个主体与他人合作；核心是通信契约 | 草案 |
