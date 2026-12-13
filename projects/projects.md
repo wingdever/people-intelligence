@@ -15,10 +15,20 @@ project-name(author-name(platform-name))
 
 **目录名用短名，全标识写在表里。** 目录名带括号不方便路径和命令行，所以目录保持 `项目名/`；唯一标识记在下表的「标识」列。需要严格引用时用标识。
 
+## 范围
+
+本目录跟踪两类项目，用「状态」列区分，不靠目录位置：
+
+- **本仓库孵化的**：如 `coop-agent`，目录里放的是项目本身（草案、讨论、观察口径）。
+- **被观察的外部项目**：如 `cangqiong3`，目录里放的是对该项目的描述与核查，不复制它的源码，不替它维护，也不主张归属。`标识` 是标识，不是授权。
+
+外部项目要写清三件事：发布主体（可能是一个组织）、作者（具体的人，见 `../authors/`）、原件地址。三者混为一谈，读者就会以为组织是人、或者以为这个项目是我们的。
+
 ## 目录
 
 | 项目 | 标识 | 作者 | 一句话 | 状态 |
 |---|---|---|---|---|
 | [`coop-agent`](coop-agent/README.md) | `coop-agent(wingdever(github))`（实现时另建仓库） | wingdever | 代表一个主体与他人合作；核心是通信契约 | 草案（不在此仓库实现） |
+| [`cangqiong3`](cangqiong3/README.md) | `mind-upload-consciousness-upload-immensity-3(mind-uploading(github))` | 李旻恒（matterwavewenhao3）、胡灵盛（HLSSLH-hls） | 把一个人的情绪习惯、行为习惯、自传体记忆编码成 8 类 TXT 再跑起来的"意识引擎" | 外部项目，非本仓库孵化；0 件过门（2026-12-13 核对） |
 
 > 本仓库自身：主地址在 <https://github.com/wingdever/people-intelligence>；日常推送与交互走 Gitee（<https://gitee.com/wingdever/people-intelligence>），再由 Gitee 同步到 GitHub。

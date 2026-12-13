@@ -414,14 +414,20 @@ authors/                  按人分组，每人一个目录
 │   └── personal-ledger.md  个人账本（动机、期权、止损）
 ├── redmaplewww/          redmaplewww
 │   └── redmaplewww.md    项目清单 + 逐门核查
-└── mind-uploading/       mind-uploading（方向在内，0 件过门）
-    └── mind-uploading.md 项目清单 + 逐门核查
+├── matterwavewenhao3/    matterwavewenhao3（李旻恒）
+│   └── matterwavewenhao3.md  项目清单 + 仓库画像
+└── hlsslh-hls/           hlsslh-hls（胡灵盛）
+    └── hlsslh-hls.md     参与项目 + 仓库画像
 projects/                 项目本身，一个项目一个目录
 ├── projects.md           项目索引与命名约定
-└── coop-agent/           合作代理
-    ├── README.md         草案：契约、场景、网络、成本
-    ├── discussions.md    讨论记录（追加式，不改历史）
-    └── observation.md    观察口径：频率假设怎么被验证
+├── coop-agent/           合作代理（本仓库孵化）
+│   ├── README.md         草案：契约、场景、网络、成本
+│   ├── discussions.md    讨论记录（追加式，不改历史）
+│   └── observation.md    观察口径：频率假设怎么被验证
+└── cangqiong3/           苍穹3号（外部项目，非本仓库孵化）
+    ├── README.md         项目描述：形态、机制、四门核查
+    ├── observation.md    复现日志（使用即校验）
+    └── structure.md      数据结构与算法笔记
 misc/                     不属于以上任何一层的方法与工具
 ├── thinking-workflow.md  思路整理
 ├── concept-precision.md  从模糊认识到可替换模块

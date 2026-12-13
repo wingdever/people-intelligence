@@ -619,7 +619,7 @@
 
 **修正**：
 
-1. `authors/mind-uploading/mind-uploading.md` 的结论由"边界外参照"改为"方向在内，当前未过门"；作者索引与 `README.md` 目录树同步。
+1. `authors/mind-uploading/mind-uploading.md` 的结论由"边界外参照"改为"方向在内，当前未过门"；作者索引与 `README.md` 目录树同步。（该文件随后已移除——组织不是作者，改记在 `matterwavewenhao3`、`HLSSLH-hls` 两条下，见 `../authors/authors.md` 第七、八次变更记录。D41 的判断本身不变。）
 2. 新增上述"副本 ≠ 记录"的收紧，写进该条目，防止靠这一点把"所有个人信息数字化"都装进边界。
 3. 门的结论不变：无 LICENSE、失效条件由登记人代填、未见第二人复现，仍是 0 件过门。
 
