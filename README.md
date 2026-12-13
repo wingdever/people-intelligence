@@ -322,6 +322,18 @@ N 对 C 的关系不是线性的：
 - **人称规则**：这份文件里不出现"我"和"作者"。这里不存在一个正在说话的个人，只存在可被反驳的说法。个人取舍、个人账目、个人计划，归 `authors/` 下各自名下，不进这份文件。
 - 不同意某条，直接改，不用问任何人。
 
+**写在哪（放错位置，迟早读错性质）：**
+
+| 讨论的是什么 | 写到哪 |
+|---|---|
+| 旗帜本身（名字、边界） | `flag/FLAG.md` |
+| 对生态、成本、公共品、知识库的推理 | 本文件 |
+| 承诺与记录机制 | `flag/INITIATIVE.md` |
+| 某个具体项目（方案、契约、讨论） | `projects/<项目名>/` |
+| 某位参与者怎么看、怎么做、打算做什么 | `authors/<作者>/` |
+| 被推翻的判断 | `flag/decisions.md` |
+| 还没答的问题 | `flag/open-questions.md` |
+
 ---
 
 ## 目录
@@ -341,12 +353,14 @@ authors/                  按人分组，每人一个目录
 ├── authors.md            三道门 + 名单索引
 ├── wingdever/            wingdever（魏宁）
 │   ├── wingdever.md      项目清单 + 仓库画像
-│   ├── preferences.md    个人偏好与交活自检（只对自己生效）
+│   ├── views.md          观点与偏好（他对平民智能、合作代理的看法）
 │   └── personal-ledger.md  个人账本（动机、期权、止损）
 └── redmaplewww/          redmaplewww
     └── redmaplewww.md    项目清单 + 逐门核查
-projects/                 项目本身
-├── coop-agent.md         合作代理（草案）
+projects/                 项目本身，一个项目一个目录
+└── coop-agent/           合作代理
+    ├── README.md         草案：契约、场景、网络、成本
+    └── discussions.md    讨论记录（追加式，不改历史）
 misc/                     不属于以上任何一层的方法与工具
 ├── thinking-workflow.md  思路整理
 └── concept-precision.md  从模糊认识到可替换模块
