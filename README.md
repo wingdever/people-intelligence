@@ -403,7 +403,7 @@ LICENSE                   CC0 1.0
 flag/                     旗帜与围绕旗帜的公共文本
 ├── FLAG.md               第一层：旗帜（无人有排他权，各自一版）
 ├── INITIATIVE.md         承诺：四条 + 记录与背书
-├── decisions.md          被推翻的判断 D1–D36
+├── decisions.md          被推翻的判断 D1–D41
 └── open-questions.md     未决问题 Q1–Q8／R1–R4／P1–P5
 authors/                  按人分组，每人一个目录
 ├── authors.md            三道门 + 名单索引
@@ -412,8 +412,10 @@ authors/                  按人分组，每人一个目录
 │   ├── opinions.md          观点与偏好（他对平民智能、合作代理的看法）
 │   ├── works.md             已做／在做／将做（原 flag/WORKS.md）
 │   └── personal-ledger.md  个人账本（动机、期权、止损）
-└── redmaplewww/          redmaplewww
-    └── redmaplewww.md    项目清单 + 逐门核查
+├── redmaplewww/          redmaplewww
+│   └── redmaplewww.md    项目清单 + 逐门核查
+└── mind-uploading/       mind-uploading（方向在内，0 件过门）
+    └── mind-uploading.md 项目清单 + 逐门核查
 projects/                 项目本身，一个项目一个目录
 ├── projects.md           项目索引与命名约定
 └── coop-agent/           合作代理
