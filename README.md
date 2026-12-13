@@ -389,6 +389,7 @@ N 对 C 的关系不是线性的：
 | 被推翻的判断 | `flag/decisions.md` |
 | 还没答的问题 | `flag/open-questions.md` |
 | 怎么验证一个假设（观察口径） | 相关项目目录下，如 `projects/coop-agent/observation.md` |
+| 怎么向别人介绍（一句话／文章／视频稿） | `misc/pitch.md` |
 
 ---
 
@@ -421,7 +422,8 @@ projects/                 项目本身，一个项目一个目录
     └── observation.md    观察口径：频率假设怎么被验证
 misc/                     不属于以上任何一层的方法与工具
 ├── thinking-workflow.md  思路整理
-└── concept-precision.md  从模糊认识到可替换模块
+├── concept-precision.md  从模糊认识到可替换模块
+└── pitch.md              对外三份材料：一句话、文章、视频稿
 ```
 
 **分目录的理由**：文件按"归谁"分，不按"是什么"分。因为混层最容易发生在同一目录里——一旦「看法」和「旗帜」并排放着，迟早会被当成同一类话。
