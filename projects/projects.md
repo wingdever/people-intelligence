@@ -1,0 +1,1 @@
+每个项目目录的名称为 project-name(author-name(platform-name))
