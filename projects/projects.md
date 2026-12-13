@@ -7,6 +7,7 @@ project-name(author-name(platform-name))
 ```
 
 - **`platform-name`**：代码托管平台，例如 `github`／`gitee`／`gitlab`。它的作用只有一个——**消除重名**。同一个作者名在不同平台上可能是不同的人，同一个项目名在不同作者名下也可能是不同的东西；带上平台，标识才唯一。
+- **填的是原件所在地，不是镜像地。** 多个平台都有一份时，取该项目**主维护、最早发布**的那一处；镜像、备份、转贴都不改标识。写错了等于指错门，别人顺着标识找不到原件。
 - **`author-name`**：发布者的账号名，不是真名。
 - **`project-name`**：项目名本身，小写加连字符。
 
@@ -18,4 +19,4 @@ project-name(author-name(platform-name))
 
 | 项目 | 标识 | 作者 | 一句话 | 状态 |
 |---|---|---|---|---|
-| [`coop-agent`](coop-agent/README.md) | `coop-agent(wingdever(gitee))` | wingdever | 代表一个主体与他人合作；核心是通信契约 | 草案 |
+| [`coop-agent`](coop-agent/README.md) | `coop-agent(wingdever(github))` | wingdever | 代表一个主体与他人合作；核心是通信契约 | 草案 |
